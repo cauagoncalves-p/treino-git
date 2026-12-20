@@ -1,1 +1,1 @@
-print("Bem vindo ao Cadastro")
+print("Cadastro de usuario")
