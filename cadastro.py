@@ -1,1 +1,1 @@
-gt
+nome = input("Nome: ")
