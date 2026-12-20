@@ -1,1 +1,2 @@
-print("Tetse realizado para o cadastro de usuario")
+print("Sistema iniciado")
+print("Versão 2.0");
