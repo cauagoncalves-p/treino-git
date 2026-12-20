@@ -1,1 +1,1 @@
-print("Cadastro de usuario")
+print("Cadastro de usuario!")
