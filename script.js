@@ -1,3 +1,4 @@
-"Versao 1 do projeto"
-"Login implementado"
-"Autentificação do email"
+"Criando projeto"
+"Funcionalidade de login"
+"Validacao de usuario"
+"Tela de autenticacao"
