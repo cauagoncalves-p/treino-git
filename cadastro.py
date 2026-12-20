@@ -1,1 +1,1 @@
-nome = input("Nome: ")
+print("Bem vindo ao Cadastro")
