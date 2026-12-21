@@ -5,6 +5,7 @@ class Cliente:
         self.telefone = telefone
 
     def cadastrar(self):
-        print(f"""Cliente {self.nome} cadastrado!
-              Dados Cadastrados: \n email: {self.email}\n telefone:{self.telefone}
-              """)
+        print(f"Cliente {self.nome} cadastrado!")
+        
+    def saudacao(self):
+        print(f"Olá, eu sou o {self.nome}")
